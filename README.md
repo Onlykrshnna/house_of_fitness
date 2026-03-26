@@ -1,4 +1,4 @@
-# Welcome to your Lovable project
+# House Of Fitness - Premium Gym Website
 
 ## Project info
 

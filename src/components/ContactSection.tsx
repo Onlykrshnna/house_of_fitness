@@ -43,41 +43,41 @@ const ContactSection = () => {
                 <MapPin className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
                 <div>
                   <h4 className="font-heading font-bold mb-1">Address</h4>
-                  <p className="text-muted-foreground text-sm">Sikka Chamber Building, DDA Market, 3rd floor, B-Block, above Canara Bank, Dilshad Garden, Delhi, 110095</p>
+                  <p className="text-muted-foreground text-sm">2nd Floor, Prasandi Market, above Freshlee, Block F, Gamma 1, Greater Noida, Uttar Pradesh 201310</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
                 <Phone className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
                 <div>
                   <h4 className="font-heading font-bold mb-1">Phone</h4>
-                  <a href="tel:+917303450400" className="text-muted-foreground text-sm hover:text-primary transition-colors">+91 73034 50400</a>
+                  <a href="tel:07290910202" className="text-muted-foreground text-sm hover:text-primary transition-colors">072909 10202</a>
                 </div>
               </div>
               <div className="flex items-start gap-4">
                 <Clock className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
                 <div>
                   <h4 className="font-heading font-bold mb-1">Opening Hours</h4>
-                  <p className="text-muted-foreground text-sm">Mon - Sat: 6:00 AM - 10:00 PM<br />Sunday: 7:00 AM - 8:00 PM</p>
+                  <p className="text-muted-foreground text-sm">19x7 Open<br />Closes at 11:00 PM</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
                 <Mail className="w-6 h-6 text-primary flex-shrink-0 mt-1" />
                 <div>
-                  <h4 className="font-heading font-bold mb-1">Email</h4>
-                  <p className="text-muted-foreground text-sm">info@hunkkyardgym.com</p>
+                  <h4 className="font-heading font-bold mb-1">Email / Social</h4>
+                  <p className="text-muted-foreground text-sm">IG: @houseoffitness_gr_noida</p>
                 </div>
               </div>
             </div>
 
             <div className="rounded-xl overflow-hidden border border-border h-[250px]">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3499.905!2d77.3174!3d28.6847!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfb0!2sDilshad+Garden!5e0!3m2!1sen!2sin!4v1"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14022.69539420042!2d77.4988!3d28.4717!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ccbb6!2sGamma+1%2C+Greater+Noida!5e0!3m2!1sen!2sin!4v1"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
-                title="Hunkkyard Gym Location"
+                title="House Of Fitness Location"
               />
             </div>
           </motion.div>
@@ -88,7 +88,7 @@ const ContactSection = () => {
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="bg-card border border-border rounded-xl p-8 space-y-5"
+            className="bg-card/60 backdrop-blur-md border border-border hover:border-primary/50 hover:shadow-glow transition-all duration-500 rounded-xl p-8 space-y-5"
           >
             <div>
               <label className="block text-sm font-medium mb-2">Name *</label>

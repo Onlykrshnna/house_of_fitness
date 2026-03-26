@@ -2,11 +2,11 @@ import { motion } from "framer-motion";
 import { Dumbbell, ShieldCheck, Sparkles, Heart, Star } from "lucide-react";
 
 const features = [
-  { icon: Dumbbell, title: "Modern Equipment", desc: "State-of-the-art machines and free weights for every workout style." },
-  { icon: ShieldCheck, title: "Certified Trainers", desc: "Expert trainers with professional certifications to guide your journey." },
-  { icon: Sparkles, title: "Clean & Hygienic", desc: "Sanitized environment with premium facilities maintained daily." },
-  { icon: Heart, title: "Supportive Community", desc: "A motivating fitness family that pushes you to achieve your goals." },
-  { icon: Star, title: "5-Star Rated Gym", desc: "Rated 5.0 on Google with 90+ glowing reviews from happy members." },
+  { icon: Dumbbell, title: "Clean & Spacious", desc: "Sanitized environment with premium facilities maintained daily." },
+  { icon: ShieldCheck, title: "Expert Trainers", desc: "Supportive trainers with professional certifications to guide your journey." },
+  { icon: Heart, title: "Group Classes", desc: "GX Classes, Zumba, and Yoga sessions for all fitness levels." },
+  { icon: Sparkles, title: "Premium Amenities", desc: "Steam, sauna, valet parking, and a dedicated workout app." },
+  { icon: Star, title: "Safe Atmosphere", desc: "Friendly and safe environment for both beginners and advanced members." },
 ];
 
 const WhyChooseUs = () => {
@@ -21,7 +21,7 @@ const WhyChooseUs = () => {
         >
           <p className="text-primary font-heading text-sm tracking-[0.3em] uppercase mb-3">Why Us</p>
           <h2 className="font-heading text-4xl md:text-5xl font-bold">
-            Why Choose <span className="text-gradient-red">Hunkkyard</span>
+            Why Choose <span className="text-gradient-red">House Of Fitness</span>
           </h2>
         </motion.div>
 
@@ -33,7 +33,7 @@ const WhyChooseUs = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="bg-card border border-border rounded-xl p-8 hover:border-primary/50 hover:shadow-glow hover:-translate-y-1 transition-all duration-300 group"
+              className="bg-card/60 backdrop-blur-md border border-border rounded-xl p-8 hover:border-primary/50 hover:shadow-glow hover:-translate-y-1 transition-all duration-300 group"
             >
               <div className="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
                 <f.icon className="w-7 h-7 text-primary" />

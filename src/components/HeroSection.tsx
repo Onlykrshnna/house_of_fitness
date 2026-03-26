@@ -1,13 +1,14 @@
+// Use the provided image as the new hero background
 import { motion } from "framer-motion";
 import { Play, PhoneCall, CalendarCheck } from "lucide-react";
-import heroImg from "@/assets/hero-gym.jpg";
+import heroImg from "../assets/hero-gym.jpg";
 
 const HeroSection = () => {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background */}
       <div className="absolute inset-0">
-        <img src={heroImg} alt="Hunkkyard Gym Interior" className="w-full h-full object-cover" />
+        <img src={heroImg} alt="House Of Fitness Gym" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background" />
       </div>
 
@@ -18,7 +19,7 @@ const HeroSection = () => {
           transition={{ duration: 0.6 }}
           className="text-primary font-heading text-lg md:text-xl tracking-[0.3em] uppercase mb-4"
         >
-          Dilshad Garden's #1 Fitness Destination
+          One of the top-rated gyms in Greater Noida
         </motion.p>
 
         <motion.h1
@@ -27,9 +28,9 @@ const HeroSection = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="font-heading text-5xl md:text-7xl lg:text-8xl font-bold leading-tight mb-6"
         >
-          Train Hard.
+          Transform Your Body.
           <br />
-          <span className="text-gradient-red">Transform Your Body.</span>
+          <span className="text-gradient-red">at House Of Fitness</span>
         </motion.h1>
 
         <motion.p
@@ -38,7 +39,7 @@ const HeroSection = () => {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-muted-foreground text-lg md:text-xl max-w-2xl mx-auto mb-10"
         >
-          Join Dilshad Garden's most motivating fitness community with expert trainers, modern equipment, and affordable plans.
+          Join Greater Noida's most motivating fitness community with expert trainers, advanced machines, and a safe atmosphere for everyone.
         </motion.p>
 
         <motion.div
@@ -60,10 +61,10 @@ const HeroSection = () => {
             <CalendarCheck className="w-5 h-5" /> Book Free Trial
           </a>
           <a
-            href="tel:+917303450400"
+            href="tel:07290910202"
             className="border border-primary/30 text-primary px-8 py-4 rounded-md font-heading text-base font-semibold uppercase tracking-wider hover:bg-primary/10 transition-colors flex items-center gap-2"
           >
-            <PhoneCall className="w-5 h-5" /> Request Callback
+            <PhoneCall className="w-5 h-5" /> Call Now
           </a>
         </motion.div>
       </div>

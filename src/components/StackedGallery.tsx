@@ -9,7 +9,7 @@ import ctaBg from "@/assets/cta-bg.jpg";
 import trainer1 from "@/assets/trainer-1.jpg";
 
 const images = [
-  { src: heroGym, alt: "Hunkkyard Gym Interior" },
+  { src: heroGym, alt: "House Of Fitness Gym Interior" },
   { src: gymEquipment, alt: "Weight Training Area" },
   { src: gymCardio, alt: "Cardio Zone" },
   { src: gymGroup, alt: "Group Fitness Classes" },
@@ -46,7 +46,7 @@ const StackedGallery = () => {
         >
           <p className="text-primary font-heading text-sm tracking-[0.3em] uppercase mb-3">Gallery</p>
           <h2 className="font-heading text-4xl md:text-5xl font-bold">
-            Inside <span className="text-gradient-red">Hunkkyard</span>
+            Inside <span className="text-gradient-red">House Of Fitness</span>
           </h2>
         </motion.div>
 

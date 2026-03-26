@@ -8,11 +8,11 @@ import trainer1 from "@/assets/trainer-1.jpg";
 
 const programs = [
   { title: "Strength Training", desc: "Build raw power with compound lifts and progressive overload.", image: gymEquipment },
-  { title: "Weight Training", desc: "Sculpt your physique with targeted muscle-building routines.", image: ctaBg },
-  { title: "Cardio Training", desc: "Boost endurance and burn fat with high-intensity cardio.", image: gymCardio },
+  { title: "Cardio Machines", desc: "Boost endurance and burn fat with high-intensity cardio.", image: gymCardio },
+  { title: "Cross-training", desc: "Dynamic and functional workouts for overall fitness.", image: ctaBg },
   { title: "Personal Training", desc: "One-on-one coaching tailored to your unique goals.", image: trainer1 },
   { title: "Zumba Classes", desc: "Fun, energetic dance workouts for all fitness levels.", image: gymGroup },
-  { title: "Athletic Training", desc: "Performance-focused training for sports and agility.", image: heroGym },
+  { title: "Yoga Sessions", desc: "Improve flexibility and mindfulness in a calming environment.", image: heroGym },
 ];
 
 const ProgramsSection = () => {

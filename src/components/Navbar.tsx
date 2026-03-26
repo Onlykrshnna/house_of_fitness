@@ -34,7 +34,7 @@ const Navbar = () => {
     >
       <div className="container mx-auto flex items-center justify-between py-4">
         <a href="#home" className="font-heading text-2xl md:text-3xl font-bold tracking-wider">
-          HUNKK<span className="text-gradient-red">YARD</span>
+          HOUSE OF<span className="text-gradient-red">FITNESS</span>
         </a>
 
         {/* Desktop Nav */}
@@ -69,7 +69,7 @@ const Navbar = () => {
           </button>
 
           <a
-            href="tel:+917303450400"
+            href="tel:07290910202"
             className="bg-gradient-red text-primary-foreground px-5 py-2.5 rounded-md font-heading text-sm font-semibold uppercase tracking-wider hover:opacity-90 transition-opacity flex items-center gap-2"
           >
             <Phone className="w-4 h-4" />
@@ -116,7 +116,7 @@ const Navbar = () => {
                 </a>
               ))}
               <a
-                href="tel:+917303450400"
+                href="tel:07290910202"
                 className="bg-gradient-red text-primary-foreground px-5 py-3 rounded-md font-heading text-sm font-semibold uppercase tracking-wider text-center"
               >
                 Join Now

@@ -29,7 +29,7 @@ const CTASection = () => {
           transition={{ delay: 0.2 }}
           className="text-muted-foreground text-lg max-w-xl mx-auto mb-10"
         >
-          Take the first step towards a stronger, healthier you. Join Hunkkyard Gym and transform your life.
+          Take the first step towards a stronger, healthier you. Join House Of Fitness and transform your life.
         </motion.p>
 
         <motion.div
@@ -43,15 +43,21 @@ const CTASection = () => {
             href="#pricing"
             className="bg-gradient-red text-primary-foreground px-8 py-4 rounded-md font-heading text-base font-semibold uppercase tracking-wider hover:opacity-90 transition-opacity shadow-glow flex items-center gap-2"
           >
-            Join Now <ArrowRight className="w-5 h-5" />
+            Join Membership <ArrowRight className="w-5 h-5" />
           </a>
           <a
-            href="https://wa.me/917303450400?text=Hi%20Hunkkyard%20Gym!%20I%20want%20to%20know%20more%20about%20membership."
+            href="tel:07290910202"
+            className="border border-border bg-secondary/50 text-foreground px-8 py-4 rounded-md font-heading text-base font-semibold uppercase tracking-wider hover:bg-secondary transition-colors flex items-center gap-2"
+          >
+            Call Gym
+          </a>
+          <a
+            href="https://instagram.com/houseoffitness_gr_noida"
             target="_blank"
             rel="noopener noreferrer"
             className="border border-border bg-secondary/50 text-foreground px-8 py-4 rounded-md font-heading text-base font-semibold uppercase tracking-wider hover:bg-secondary transition-colors flex items-center gap-2"
           >
-            <MessageCircle className="w-5 h-5" /> WhatsApp Us
+            <MessageCircle className="w-5 h-5" /> Visit Instagram
           </a>
         </motion.div>
       </div>

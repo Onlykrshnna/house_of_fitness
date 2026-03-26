@@ -5,10 +5,10 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 const getBMICategory = (bmi: number) => {
-  if (bmi < 18.5) return { label: "Underweight", color: "hsl(200, 80%, 50%)", suggestion: "You may benefit from strength training and a protein-rich diet to build healthy muscle mass. Our trainers at Hunkkyard can create a personalized weight gain plan for you." };
-  if (bmi < 25) return { label: "Normal", color: "hsl(120, 60%, 45%)", suggestion: "Great job! You're in a healthy BMI range. Maintain your fitness with a balanced mix of strength training, cardio, and Zumba classes at Hunkkyard Gym." };
-  if (bmi < 30) return { label: "Overweight", color: "hsl(40, 90%, 50%)", suggestion: "Combining cardio and strength training can help you reach a healthier weight. Our certified trainers at Hunkkyard will design a fat-burning program tailored to your needs." };
-  return { label: "Obese", color: "hsl(0, 80%, 50%)", suggestion: "A structured fitness program with guided nutrition can make a huge difference. Start with personal training at Hunkkyard Gym — our trainers specialize in safe, effective weight loss." };
+  if (bmi < 18.5) return { label: "Underweight", color: "hsl(200, 80%, 50%)", suggestion: "You may benefit from strength training and a protein-rich diet to build healthy muscle mass. Our trainers at House Of Fitness can create a personalized weight gain plan for you." };
+  if (bmi < 25) return { label: "Normal", color: "hsl(120, 60%, 45%)", suggestion: "Great job! You're in a healthy BMI range. Maintain your fitness with a balanced mix of strength training, cardio, and Zumba classes at House Of Fitness." };
+  if (bmi < 30) return { label: "Overweight", color: "hsl(40, 90%, 50%)", suggestion: "Combining cardio and strength training can help you reach a healthier weight. Our certified trainers at House Of Fitness will design a fat-burning program tailored to your needs." };
+  return { label: "Obese", color: "hsl(0, 80%, 50%)", suggestion: "A structured fitness program with guided nutrition can make a huge difference. Start with personal training at House Of Fitness — our trainers specialize in safe, effective weight loss." };
 };
 
 const BMIResultPage = () => {
@@ -115,7 +115,7 @@ const BMIResultPage = () => {
             className="mt-10 bg-card border border-border rounded-xl p-8 text-center"
           >
             <h2 className="font-heading text-2xl md:text-3xl font-bold mb-3">
-              Start Your Fitness Journey at <span className="text-gradient-red">Hunkkyard</span>
+              Start Your Fitness Journey at <span className="text-gradient-red">House Of Fitness</span>
             </h2>
             <p className="text-muted-foreground text-sm mb-8">Our expert trainers will create a personalized plan based on your BMI and fitness goals.</p>
 
@@ -130,7 +130,7 @@ const BMIResultPage = () => {
                 <PhoneCall className="w-4 h-4" /> Callback
               </Link>
               <a
-                href="https://wa.me/917303450400?text=Hi%20Hunkkyard!%20I%20just%20checked%20my%20BMI%20and%20want%20to%20start%20training."
+                href="https://wa.me/917290910202?text=Hi%20House%20Of%20Fitness!%20I%20just%20checked%20my%20BMI%20and%20want%20to%20start%20training."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="border border-border text-foreground py-3 rounded-md font-heading text-sm font-semibold uppercase tracking-wider hover:border-primary hover:text-primary transition-all flex items-center justify-center gap-2"

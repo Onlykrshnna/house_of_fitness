@@ -7,10 +7,10 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-10 mb-10">
           <div>
             <h3 className="font-heading text-2xl font-bold mb-4">
-              HUNKK<span className="text-gradient-red">YARD</span>
+              HOUSE OF<span className="text-gradient-red">FITNESS</span>
             </h3>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              Dilshad Garden's most motivating fitness community with expert trainers, modern equipment, and affordable plans.
+              Greater Noida's most motivating fitness community with expert trainers, modern equipment, and premium facilities.
             </p>
           </div>
 
@@ -35,22 +35,22 @@ const Footer = () => {
             <div className="space-y-3 text-sm text-muted-foreground">
               <div className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-primary flex-shrink-0 mt-0.5" />
-                <span>Sikka Chamber Building, 3rd floor, B-Block, Dilshad Garden, Delhi 110095</span>
+                <span>2nd Floor, Prasandi Market, Gamma 1, Greater Noida, 201310</span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-primary flex-shrink-0" />
-                <a href="tel:+917303450400" className="hover:text-primary transition-colors">+91 73034 50400</a>
+                <a href="tel:07290910202" className="hover:text-primary transition-colors">072909 10202</a>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-primary flex-shrink-0" />
-                <span>info@hunkkyardgym.com</span>
+                <span>IG: @houseoffitness_gr_noida</span>
               </div>
             </div>
           </div>
         </div>
 
         <div className="border-t border-border pt-6 text-center text-muted-foreground text-xs">
-          © {new Date().getFullYear()} Hunkkyard Gym. All rights reserved.
+          © {new Date().getFullYear()} House Of Fitness. All rights reserved.
         </div>
       </div>
     </footer>

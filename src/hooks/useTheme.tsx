@@ -11,7 +11,7 @@ export const useTheme = () => useContext(ThemeContext);
 
 export const ThemeProvider = ({ children }: { children: ReactNode }) => {
   const [theme, setTheme] = useState<Theme>(() => {
-    const saved = localStorage.getItem("hunkkyard-theme");
+    const saved = localStorage.getItem("houseoffitness-theme");
     return (saved as Theme) || "dark";
   });
 
@@ -24,7 +24,7 @@ export const ThemeProvider = ({ children }: { children: ReactNode }) => {
       root.classList.add("light");
       root.classList.remove("dark");
     }
-    localStorage.setItem("hunkkyard-theme", theme);
+    localStorage.setItem("houseoffitness-theme", theme);
   }, [theme]);
 
   const toggleTheme = () => setTheme((t) => (t === "dark" ? "light" : "dark"));

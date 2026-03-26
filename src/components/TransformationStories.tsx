@@ -3,10 +3,10 @@ import { motion, useInView } from "framer-motion";
 import { ChevronLeft, ChevronRight, TrendingDown, TrendingUp } from "lucide-react";
 
 const transformations = [
-  { name: "Rajesh K.", before: "92 kg", after: "74 kg", result: "Lost 18 kg in 6 months", story: "Hunkkyard gave me the discipline and support to completely transform my body. The trainers pushed me every day!" },
+  { name: "Rajesh K.", before: "92 kg", after: "74 kg", result: "Lost 18 kg in 6 months", story: "House Of Fitness gave me the discipline and support to completely transform my body. The trainers pushed me every day!" },
   { name: "Priya M.", before: "78 kg", after: "62 kg", result: "Lost 16 kg in 5 months", story: "The Zumba and cardio classes were life-changing. I feel more confident and energetic than ever." },
   { name: "Amit S.", before: "65 kg", after: "78 kg", result: "Gained 13 kg muscle", story: "Went from skinny to strong. The personal training program was exactly what I needed." },
-  { name: "Sneha D.", before: "85 kg", after: "68 kg", result: "Lost 17 kg in 7 months", story: "The community and trainers kept me accountable. Best decision I ever made joining Hunkkyard!" },
+  { name: "Sneha D.", before: "85 kg", after: "68 kg", result: "Lost 17 kg in 7 months", story: "The community and trainers kept me accountable. Best decision I ever made joining House Of Fitness!" },
 ];
 
 const TransformationStories = () => {

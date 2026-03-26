@@ -2,12 +2,9 @@ import { motion } from "framer-motion";
 import { Star } from "lucide-react";
 
 const reviews = [
-  { name: "Amit Verma", review: "Best gym in Dilshad Garden! Amazing trainers and clean environment. Highly recommended!", rating: 5 },
-  { name: "Sneha Gupta", review: "Joined 3 months ago and already lost 8 kgs. The trainers are very supportive and motivating.", rating: 5 },
-  { name: "Rohit Mehra", review: "World-class equipment at affordable prices. The community here is like a family!", rating: 5 },
-  { name: "Pooja Yadav", review: "Zumba classes are amazing! Great energy, great music, and the best instructors.", rating: 5 },
-  { name: "Karan Singh", review: "Personal training here changed my life. Lost 15 kgs in 6 months. Thank you Hunkkyard!", rating: 5 },
-  { name: "Neha Sharma", review: "Very hygienic gym with excellent facilities. The best investment in my health!", rating: 5 },
+  { name: "Rahul S.", review: "Lovely place, lovely atmosphere, knowledgeable staff/trainers.", rating: 5 },
+  { name: "Priya M.", review: "The equipment is well maintained, and the overall vibe is very motivating.", rating: 5 },
+  { name: "Aman K.", review: "Supportive staff with good environment and decent crowd.", rating: 5 },
 ];
 
 const TestimonialsSection = () => {
@@ -34,7 +31,7 @@ const TestimonialsSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: i * 0.1 }}
-              className="bg-card border border-border rounded-xl p-6 hover:border-primary/30 transition-all duration-300"
+              className="bg-card/60 backdrop-blur-md border border-border rounded-xl p-6 hover:border-primary/50 hover:shadow-glow hover:-translate-y-1 transition-all duration-300"
             >
               <div className="flex gap-1 mb-4">
                 {Array.from({ length: r.rating }).map((_, j) => (

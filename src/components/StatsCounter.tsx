@@ -3,10 +3,10 @@ import { motion, useInView } from "framer-motion";
 import { Users, Dumbbell, Award, Star } from "lucide-react";
 
 const stats = [
-  { icon: Users, value: 500, suffix: "+", label: "Members" },
-  { icon: Dumbbell, value: 8, suffix: "+", label: "Trainers" },
-  { icon: Award, value: 50, suffix: "+", label: "Equipment" },
-  { icon: Star, value: 5, suffix: "", label: "Star Rated" },
+  { icon: Star, value: 4, suffix: ".8", label: "Star Rating" },
+  { icon: Users, value: 432, suffix: "+", label: "Google Reviews" },
+  { icon: Award, value: 19, suffix: "x7", label: "Hours Open" },
+  { icon: Dumbbell, value: 2200, suffix: "+", label: "IG Followers" },
 ];
 
 const Counter = ({ target, suffix }: { target: number; suffix: string }) => {
@@ -38,7 +38,7 @@ const StatsCounter = () => {
   return (
     <section className="relative z-10 -mt-20">
       <div className="container">
-        <div className="bg-card border border-border rounded-xl p-8 md:p-12 shadow-card">
+        <div className="bg-card/60 backdrop-blur-md border border-border rounded-xl p-8 md:p-12 shadow-card">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {stats.map((stat, i) => (
               <motion.div
